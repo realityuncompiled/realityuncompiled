@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td width="34%" align="center">
-<img src="assets/profile-scene.jpg" width="260" alt="A cozy illustrated desk, books and a sleeping cat">
+<img src="assets/profile-new.jpeg" width="220" alt="Profile illustration">
 </td>
 <td width="66%" align="left">
 
